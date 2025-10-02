@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+:root {
+  --green: #148b77;
+  --white: #fff;
+  --black: #333333;
+  --poppins: "Poppins", sans-serif;
+  --ash: #e9fcf9;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--green);
+}
+
+.form-container {
+  width: 35%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  padding-top: 40px;
+}
+.form-container img {
+  width: 100%;
+}
+
+.form-header {
+  width: 95%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.form-header .logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.form-header .logo p {
+  color: #3fb763;
+  font-size: 2.4vw;
+  font-family: var(--poppins);
+  font-weight: 400;
+}
+.form-header button {
+  width: fit-content;
+  background: none;
+  margin-left: auto;
+  border: none;
+}
+form {
+  width: 95%;
+  margin: 0 auto;
+}
+label {
+  font-size: 14px;
+
+  margin-bottom: 10px;
+  display: block;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 25px;
+  border: 1.9px solid #ddd;
+  border-radius: 25px;
+  outline: green;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+select {
+  appearance: none;
+  background: url("./images/Arrow - Down 2.svg") no-repeat;
+  background-position: right 15px center;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  background: var(--green);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-family: var(--poppins);
+  cursor: pointer;
+  margin: 15px 0;
+}
+
+@media (max-width: 900px) {
+
+.form-container {
+  width: 55%;
+  padding: 20px;
+  padding-top: 40px;
+  margin: 70px;
+}
+
+}
+
+@media (max-width: 700px) {
+  .form-container {
+  width: 65%;
+  padding: 20px;
+  padding-top: 40px;
+}
+
+@media (max-width: 700px) {
+  .form-container{
+    width: 80%;
+  }
+}
+}
+
